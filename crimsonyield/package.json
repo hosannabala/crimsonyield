@@ -1,0 +1,39 @@
+{
+  "name": "crimsonyield",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "next": "14.0.4",
+    "react": "18.2.0",
+    "react-dom": "18.2.0",
+    "typescript": "5.3.3",
+    "tailwindcss": "3.4.0",
+    "postcss": "8.4.21",
+    "autoprefixer": "10.4.14",
+    "framer-motion": "^10.16.0",
+    "react-hook-form": "^7.47.0",
+    "@hookform/resolvers": "^3.3.2",
+    "zod": "^3.22.4",
+    "@stacks/auth": "^6.15.0",
+    "@stacks/connect": "^7.8.0",
+    "@stacks/transactions": "^6.15.0",
+    "recharts": "^2.8.0",
+    "lucide-react": "^0.263.1",
+    "clsx": "^2.0.0",
+    "tailwind-merge": "^2.0.0",
+    "sonner": "^1.2.4",
+    "crypto-js": "^4.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.4.2",
+    "@types/react": "^18.2.21",
+    "eslint": "8.44.0",
+    "eslint-config-next": "14.0.4"
+  }
+}

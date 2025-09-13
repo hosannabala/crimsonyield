@@ -1,0 +1,55 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;900&display=swap');
+
+:root{
+  --crimson:#DC143C;
+  --white:#FFFFFF;
+  --bg:#FFFFFF;
+}
+
+html,body,#__next{ height:100%; background:var(--bg) }
+
+* { box-sizing: border-box; }
+
+body {
+  font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+  color:#0f172a;
+}
+
+/* minimalist utility helpers */
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 32px;
+}
+
+/* crimson accents */
+.btn-crimson {
+  background: var(--crimson);
+  color: white;
+}
+
+/* subtle elevation system */
+.card {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(12, 14, 20, 0.06);
+  padding: 16px;
+}
+
+/* crisp focus outlines */
+:focus {
+  outline: 3px solid rgba(220,20,60,0.12);
+  outline-offset: 2px;
+}
+
+/* skeleton */
+.skeleton {
+  background: linear-gradient(90deg,#f3f4f6 0%, #eee 50%, #f3f4f6 100%);
+  background-size: 200% 100%;
+  animation: shine 1.4s linear infinite;
+}
+@keyframes shine {
+  to { background-position: 200% 0; }
+}
